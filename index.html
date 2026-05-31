@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SunTrace — Smart Solar-Powered Infrastructure</title>
+
+    <!-- Tailwind CSS v4 Play CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        .container-custom {
+            @apply max-w-7xl mx-auto px-5;
+        }
+
+        .card {
+            @apply bg-white rounded-2xl shadow-lg overflow-hidden border border-amber-100/40;
+        }
+    </style>
+</head>
+<body class="text-slate-800 bg-slate-50/50">
+
+    <!-- Header Navigation -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm">
+        <div class="container-custom flex justify-between items-center py-5">
+            
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-amber-500 rounded-lg flex items-center justify-center font-black text-white">☀️</div>
+                <h1 class="text-3xl font-bold text-slate-900 tracking-tight">
+                    Sun<span class="text-amber-500">Trace</span>
+                </h1>
+            </div>
+
+            <nav class="hidden md:flex gap-8 font-medium text-slate-600">
+                <a href="#" class="hover:text-amber-500 transition">Home</a>
+                <a href="#metrics" class="hover:text-amber-500 transition">Efficiency</a>
+                <a href="#ecosystem" class="hover:text-amber-500 transition">Ecosystem</a>
+                <a href="#deploy" class="hover:text-amber-500 transition">Deploy Now</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-24 lg:py-32">
+        <div class="container-custom grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+            <div>
+                <p class="text-amber-600 font-bold mb-4 text-sm tracking-wide uppercase">
+                    Sustainable Architecture &amp; Automation
+                </p>
+
+                <h2 class="text-5xl md:text-6xl font-black mb-6 text-slate-950 leading-tight">
+                    Follow the Sun. <br>Illuminate Smarter.
+                </h2>
+
+                <p class="text-slate-600 text-lg mb-8 max-w-xl leading-relaxed">
+                    SunTrace rewrites institutional energy consumption with off-grid, adaptive sensor networks. By pairing highly efficient solar nodes with micro-grid PIR tracking, we bring self-sustaining, intelligent path lighting straight to campus and civic architecture.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-amber-500 hover:bg-amber-600 text-white font-semibold px-8 py-4 rounded-2xl transition shadow-lg shadow-amber-500/20 cursor-pointer">
+                        Request Proposal
+                    </button>
+
+                    <button class="border-2 border-slate-200 text-slate-700 hover:border-amber-500 hover:text-amber-500 font-semibold px-8 py-4 rounded-2xl transition cursor-pointer">
+                        See Tech Spec
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hero Feature Image Frame -->
+            <div class="relative">
+                <div class="absolute inset-0 bg-gradient-to-tr from-amber-400 to-orange-200 rounded-3xl blur-2xl opacity-15 w-full h-full"></div>
+                
+                <img
+                    src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800"
+                    alt="Modern sustainable architecture with clean solar panels"
+                    class="relative rounded-3xl shadow-2xl w-full h-[500px] object-cover"
+                >
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Metric Stats Section -->
+    <section id="metrics" class="pb-24 scroll-mt-20">
+        <div class="container-custom">
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+
+                <div class="card p-8 text-center hover:shadow-xl transition-shadow">
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Grid Independence</div>
+                    <div class="text-5xl font-black text-amber-500 mb-2">100%</div>
+                    <p class="text-slate-600 text-sm">Off-Grid Solar Autonomy</p>
+                </div>
+
+                <div class="card p-8 text-center hover:shadow-xl transition-shadow">
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Waste Elimination</div>
+                    <div class="text-5xl font-black text-emerald-500 mb-2">65%</div>
+                    <p class="text-slate-600 text-sm">Average Carbon Reduction</p>
+                </div>
+
+                <div class="card p-8 text-center hover:shadow-xl transition-shadow">
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Tracking Speed</div>
+                    <div class="text-5xl font-black text-orange-500 mb-2">&lt; 0.2s</div>
+                    <p class="text-slate-600 text-sm">Adaptive PIR Response Time</p>
+                </div>
+
+                <div class="card p-8 text-center hover:shadow-xl transition-shadow">
+                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Backup Battery</div>
+                    <div class="text-5xl font-black text-slate-700 mb-2">72h</div>
+                    <p class="text-slate-600 text-sm">Continuous Storage Nodes</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem Section -->
+    <section id="ecosystem" class="pb-24 scroll-mt-20">
+        <div class="container-custom">
+
+            <div class="text-center mb-16">
+                <p class="text-amber-600 font-bold uppercase tracking-widest mb-4 text-sm">
+                    The Architecture
+                </p>
+                <h2 class="text-4xl md:text-5xl font-black text-slate-950">
+                    Integrated Solar Infrastructure
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+                <!-- Card 1 -->
+                <div class="card hover:-translate-y-2 transition duration-300">
+                    <img
+                        src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600"
+                        alt="Solar energy collection matrix hardware"
+                        class="w-full h-72 object-cover"
+                    >
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-slate-900">The Trace Cells</h3>
+                            <span class="bg-amber-100 text-amber-800 font-semibold px-4 py-1 rounded-full text-xs uppercase">
+                                Hardware
+                            </span>
+                        </div>
+                        <p class="text-slate-600 leading-7 mb-6">
+                            Compact, weather-resilient PV panels and integrated power banks engineered to capture minimal scattered daylight.
+                        </p>
+                        <button class="text-amber-600 hover:text-amber-700 font-bold flex items-center gap-2 group transition cursor-pointer">
+                            Explore Engineering <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card hover:-translate-y-2 transition duration-300">
+                    <img
+                        src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600"
+                        alt="Digital logic board mesh routing"
+                        class="w-full h-72 object-cover"
+                    >
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-slate-900">Adaptive Mesh</h3>
+                            <span class="bg-emerald-100 text-emerald-800 font-semibold px-4 py-1 rounded-full text-xs uppercase">
+                                Software
+                            </span>
+                        </div>
+                        <p class="text-slate-600 leading-7 mb-6">
+                            Dynamic routing arrays that sync indoor light paths in real-time based on human motion vectors.
+                        </p>
+                        <button class="text-emerald-600 hover:text-emerald-700 font-bold flex items-center gap-2 group transition cursor-pointer">
+                            Explore Engineering <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card hover:-translate-y-2 transition duration-300">
+                    <img
+                        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600"
+                        alt="Sustainable corporate real estate building interior hallway"
+                        class="w-full h-72 object-cover"
+                    >
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-2xl font-bold text-slate-900">Smart VertiNodes</h3>
+                            <span class="bg-orange-100 text-orange-800 font-semibold px-4 py-1 rounded-full text-xs uppercase">
+                                Modules
+                            </span>
+                        </div>
+                        <p class="text-slate-600 leading-7 mb-6">
+                            Sleek lighting sensors optimized for school hallways, workspace corridors, and facility grid integrations.
+                        </p>
+                        <button class="text-orange-600 hover:text-orange-700 font-bold flex items-center gap-2 group transition cursor-pointer">
+                            Explore Engineering <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action Section -->
+    <section id="deploy" class="pb-24 scroll-mt-20">
+        <div class="container-custom">
+            <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 rounded-3xl p-12 text-white text-center relative overflow-hidden shadow-xl shadow-amber-500/10">
+                
+                <div class="absolute right-0 bottom-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -mr-20 -mb-20"></div>
+
+                <h2 class="text-4xl md:text-5xl font-black mb-6 relative z-10">
+                    Ready to Transition to Net-Zero?
+                </h2>
+
+                <p class="text-lg mb-8 max-w-2xl mx-auto leading-8 opacity-90 relative z-10">
+                    Join the digital sustainable revolution. Secure early infrastructure access packages or register your institution as an adaptive testing node.
+                </p>
+
+                <button class="bg-slate-950 text-white hover:bg-slate-900 font-semibold px-8 py-4 rounded-2xl transition relative z-10 shadow-lg cursor-pointer">
+                    Request Project Deployment
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
